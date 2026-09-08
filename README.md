@@ -1,6 +1,7 @@
 # ESPN CRICKET DATA ANALYSIS
 
-### Dashboard Link :
+### Dashboard Link : https://app.powerbi.com/groups/me/reports/dc6cdeb7-ecef-4ccd-84c0-2625b511228d/ReportSection?experience=power-bi
+
 ### Data Source: Web Scraping
 ## Problem Statement
 This dashboard helps sports analysts, cricket fans, and team management understand player and team performance using ESPN cricket match data. It provides insights into batting, bowling, and match outcomes so users can evaluate strengths, weaknesses, and consistency of players across different formats and matches.
